@@ -15,11 +15,11 @@
     body {
       background-color: #f8e7ff;
       color: #2e2e2e;
-      line-height: 1.6;
+      line-height: 1.8;
     }
 
     .container {
-      max-width: 1100px;
+      max-width: 1200px;
       margin: 0 auto;
       padding: 60px 20px;
     }
@@ -37,19 +37,24 @@
     header p {
       font-size: 1.2rem;
       color: #352929;
-      max-width: 600px;
+      max-width: 900px;
       margin: 0 auto;
     }
 
     .gallery {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
       gap: 20px;
     }
 
+    @media (min-width: 900px) {
+      .gallery {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
     .gallery img {
       width: 100%;
-      height: 250px;
+      aspect-ratio: 5 / 3;
       object-fit: cover;
       border-radius: 12px;
       transition: transform 0.3s ease, opacity 0.3s ease;
@@ -74,7 +79,19 @@
     <header>
       <h1>pochitafan Portfolio</h1>
       <p>
-        Hi I'm pochitafan! I am taking commissions for Roblox builds. Below is some of my work. I mainly do stylized, low-poly, and stud style builds, but am open to seeing any project you have for me! Reach out to me on discord @chachkalini for further inquiries.
+        Hey! I'm pochitafan, and I'm currently open for Roblox build commissions. <br>
+
+        I specialize in stylized, low-poly, and stud-style builds, but I'm always happy to hear out new ideas and explore different styles if you have a specific vision in mind. <br>
+
+        I'm very diligent about delivering a polished final product and making sure you're completely satisfied. I'll work closely with you throughout the process, provide updates, and revise as needed to ensure the build turns out exactly how you want it. <br> <br>
+
+        <b>Payment Info: </b> <br>
+
+        Accepted through Robux or PayPal <br>
+
+        Payments are required throughout the building process (not all at once upfront) <br>
+
+        If you're interested or have questions, feel free to reach out to me on Discord: @chachkalini
       </p>
     </header>
 
